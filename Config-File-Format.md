@@ -57,13 +57,15 @@ Make sure you always backup your custom configs.
     - `not (Base.crimson and not (Thorium.coznix or Base.moonlord))`
 ### Adding Support in Your Mod
 - If you are a mod author, you may also employ the usage of Mod.Call in order to add built-in support for your mod. See [the BetterTaxesAPI.cs file](https://github.com/atenfyr/bettertaxes/blob/master/BetterTaxesAPI.cs).
+## EnableAutoCollect
+- This field corresponds to whether or not the Tax Collector will automatically placed stored money into any personal storage item in his room at midnight.
 ## TimeBetweenPaychecks
 - This field corresponds to the amount of time in seconds that is separated between paychecks, or when money is contributed to the Tax Collector's "storage." In vanilla Terraria, this is 60 seconds. Note that when the Enchanted Sundial is active, one second corresponds to what would otherwise be a minute.
 ## MoneyCap
 - This field corresponds to the maximum amount of money in copper coins that the Tax Collector can hold at one period of time. In vanilla Terraria, this is 10 gold, or 100,000 copper. Any money earned that would put the user over the cap is discarded.
+## HappinessBoost
+- This field corresponds to the amount to multiply the happiness tax rate and cap multiplier by. By default, this is 0.0 (disabled).
 ## ExpertModeBoost
 - This field corresponds to the number to multiply the rent values by in expert mode worlds. By default, this is 1.5.
-## AddCustomDialog
-- This field is a boolean (true or false) which corresponds to whether or not the new lines of dialog should be added to the Tax Collector's dialog pool.
-## EnableAutoCollect
-- This field corresponds to whether or not the Tax Collector will automatically placed stored money into any personal storage item in his room at midnight.
+## MasterModeBoost
+- This field corresponds to the number to multiply the rent values by in master mode worlds. By default, this is 2.0.
