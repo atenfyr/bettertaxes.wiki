@@ -28,7 +28,7 @@ Make sure you always backup your custom configs.
     - `Calamity.astrumDeus`: Astrum Deus has been defeated.
     - `Calamity.plaguebringer`: The Plaguebringer Goliath has been defeated.
     - `Calamity.ravager`: The Ravager has been defeated.
-    - `Calamity.bumblebirb`: Bumblebirb has been defeated.
+    - `Calamity.dragonfolly`: Dragonfolly has been defeated.
     - `Calamity.providence`: Providence, the Profaned Goddess has been defeated.
     - `Calamity.dog`: The Devourer of Gods has been defeated.
     - `Calamity.yharon`: Yharon has been defeated.
